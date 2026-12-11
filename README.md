@@ -55,7 +55,6 @@ Across `N_test = 611` held-out `<40%` sequences, **129 genuine BLASTp-miss / Enz
 
 | File | Description |
 | :--- | :--- |
-| `enzyfuse_v5.py` | Core 4K (`80–400 aa`) 8-class, 6-class, 4-tier EC hierarchy (`L1–L4`), ablation, and baseline suite |
 | `enzyfuse_journal_upgrade.py` | Expanded 12K (`80–1,000 aa`) ESM-2 `8M / 35M / 150M` scaling study + zero-overlap `New-392` & `Price-149` external validation |
 | `enzyfuse_12k_stats_audit.py` | 5-seed stability (`Seeds 42–46`), 95% Wilson CIs, exact paired McNemar discordant counts (`n10`, `n01`), per-class AUC, and `α × γ` sensitivity sweep |
 | `enzyfuse_twilight_case_study.py` | Strict `<40%` CD-HIT + NCBI BLASTp (`E ≤ 1e-3`) twilight-zone biological case-study extractor |
