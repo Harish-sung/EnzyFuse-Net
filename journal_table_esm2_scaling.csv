@@ -1,0 +1,4 @@
+backbone,hf_checkpoint,backbone_params_M,embed_dim,trainable_params,embed_time_s,ms_per_protein,peak_vram_mb,test_acc_pct,macro_f1_pct,mcc,val_alpha,val_gamma
+ESM-2 8M,facebook/esm2_t6_8M_UR50D,8.0,320,232456,196.37,16.36,1741.7,74.09,74.08,0.7039,0.6,0.35
+ESM-2 35M,facebook/esm2_t12_35M_UR50D,35.0,480,314376,529.08,44.09,1409.0,79.65,80.14,0.767,0.15,1.25
+ESM-2 150M,facebook/esm2_t30_150M_UR50D,150.0,640,396296,1628.32,135.69,1423.8,83.07,83.22,0.8064,0.25,0.35

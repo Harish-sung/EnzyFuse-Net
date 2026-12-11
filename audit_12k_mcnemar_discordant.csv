@@ -1,0 +1,10 @@
+backbone,comparison,both_correct_n11,modelA_only_n10,modelB_only_n01,both_wrong_n00,mcnemar_chi2,p_value
+ESM-2 8M,Dual-V5 vs. GELU Only,1259,18,9,439,2.3704,1.237e-01
+ESM-2 8M,Dual-V5 vs. SupCon Only,1207,70,64,384,0.1866,6.658e-01
+ESM-2 8M,Dual-V5 vs. 20-D AAC RF,568,709,78,370,504.3202,1.091e-111
+ESM-2 35M,Dual-V5 vs. GELU Only,1346,49,27,303,5.8026,1.600e-02
+ESM-2 35M,Dual-V5 vs. SupCon Only,1366,29,23,307,0.4808,4.881e-01
+ESM-2 35M,Dual-V5 vs. 20-D AAC RF,591,804,55,275,651.3434,1.140e-143
+ESM-2 150M,Dual-V5 vs. GELU Only,1429,28,19,249,1.3617,2.432e-01
+ESM-2 150M,Dual-V5 vs. SupCon Only,1411,46,21,247,8.597,3.367e-03
+ESM-2 150M,Dual-V5 vs. 20-D AAC RF,603,854,43,225,731.4381,4.360e-161

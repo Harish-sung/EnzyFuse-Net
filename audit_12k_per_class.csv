@@ -1,0 +1,25 @@
+backbone,class,support,precision_pct,recall_pct,f1_pct,ovr_auc_pct
+ESM-2 8M,EC 1: Oxidoreductases,225,84.31,76.44,80.19,96.53
+ESM-2 8M,EC 2: Transferases,227,82.61,75.33,78.8,94.43
+ESM-2 8M,EC 3: Hydrolases,231,65.99,70.56,68.2,92.28
+ESM-2 8M,EC 4: Lyases,224,54.34,64.29,58.9,87.27
+ESM-2 8M,EC 5: Isomerases,223,69.4,56.95,62.56,90.27
+ESM-2 8M,EC 6: Ligases,150,69.64,78.0,73.58,95.33
+ESM-2 8M,EC 7: Translocases,226,92.89,92.48,92.68,99.4
+ESM-2 8M,Non-Enzyme (Control),219,76.99,79.45,78.2,96.33
+ESM-2 35M,EC 1: Oxidoreductases,225,87.61,84.89,86.23,98.08
+ESM-2 35M,EC 2: Transferases,227,85.12,80.62,82.81,95.33
+ESM-2 35M,EC 3: Hydrolases,231,66.8,73.16,69.83,93.42
+ESM-2 35M,EC 4: Lyases,224,70.54,70.54,70.54,93.16
+ESM-2 35M,EC 5: Isomerases,223,74.25,77.58,75.88,93.88
+ESM-2 35M,EC 6: Ligases,150,92.97,79.33,85.61,95.22
+ESM-2 35M,EC 7: Translocases,226,96.35,93.36,94.83,99.38
+ESM-2 35M,Non-Enzyme (Control),219,81.28,87.21,84.14,97.42
+ESM-2 150M,EC 1: Oxidoreductases,225,87.45,89.78,88.6,98.25
+ESM-2 150M,EC 2: Transferases,227,84.75,83.26,84.0,94.73
+ESM-2 150M,EC 3: Hydrolases,231,77.2,83.55,80.25,96.07
+ESM-2 150M,EC 4: Lyases,224,77.83,76.79,77.3,97.02
+ESM-2 150M,EC 5: Isomerases,223,79.7,70.4,74.76,92.84
+ESM-2 150M,EC 6: Ligases,150,95.45,84.0,89.36,93.16
+ESM-2 150M,EC 7: Translocases,226,92.92,98.67,95.71,99.8
+ESM-2 150M,Non-Enzyme (Control),219,84.42,89.04,86.67,98.36

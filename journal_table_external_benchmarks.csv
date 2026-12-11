@@ -1,0 +1,7 @@
+benchmark,n_proteins,backbone,l1_hit_accuracy_pct,weighted_f1_pct,macro_f1_pct
+New-392,366,ESM-2 8M,77.05,77.69,68.85
+Price-149,149,ESM-2 8M,69.13,71.17,62.12
+New-392,366,ESM-2 35M,83.61,84.64,77.63
+Price-149,149,ESM-2 35M,73.15,74.16,66.99
+New-392,366,ESM-2 150M,79.78,81.52,78.09
+Price-149,149,ESM-2 150M,65.1,62.03,58.66
